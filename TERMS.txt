@@ -1,0 +1,91 @@
+Pyrite 使用條款
+=============
+
+版權所有 © Pyrite作者。保留一切未明示授與的權利。
+
+使用、安裝或轉發Pyrite（Windows 版，以下稱「本軟體」），即表示你同意以下條款。不同意的話，請不要使用。
+
+1. 授權範圍
+   (1) 你可以免費使用本軟體，個人或團體使用都可以。
+   (2) 你可以把未經修改的官方安裝檔原樣轉給他人，但不得收取費用，也不得冒稱是你製作的。
+   (3) 你不得：販售或出租本軟體；散佈修改過的版本，或把本軟體包進其他軟體一起散佈；
+       移除或更改本軟體中的版權與授權聲明；在法律允許的範圍內，對本軟體進行反組譯、反編譯或還原工程。
+   (4) 本軟體所含的第三方開放原始碼元件，依其各自的授權使用（授權聲明隨附在安裝檔內），
+       本條款不限制你依那些授權所享有的權利。
+
+2. 資料與第三方服務
+   (1) 本軟體的資料存在你的電腦上，不會上傳。作者不會收集、也無法取得你的資料；備份由你自己負責。
+   (2) 你記外幣時，本軟體可能向公開的匯率服務（open.er-api.com、臺灣銀行）查匯率，不會送出你的帳；可以在設定裡關掉。
+       匯率、利息、信用卡應繳金額等都是估算，只供參考，實際以銀行的帳單為準；本軟體不提供理財、稅務或法律建議。
+   (3) 你放進本軟體的內容，須自行確認有權使用。
+
+3. 禁止的用途
+   你不得使用本軟體侵害他人的著作權或其他權利，也不得用於任何違法的目的。
+
+4. （保留）
+
+5. 不提供任何保證
+   本軟體依「現狀」提供，不附帶任何明示或默示的保證，包括但不限於適售性、特定用途適用性及不侵權的保證。
+
+6. 責任限制
+   在法律允許的最大範圍內，本軟體的作者對因使用或無法使用本軟體而產生的任何損害，包括資料遺失、
+   營業損失或其他直接、間接、附帶或衍生的損害，均不負賠償責任，即使已被告知可能發生此類損害亦同。
+
+7. 條款的變更與終止
+   (1) 作者可以修改本條款；新版本的條款隨新版本的軟體發布，並適用於該版本。
+   (2) 你違反本條款時，本條款授與你的權利自動終止，你應停止使用並刪除本軟體。
+
+8. 其他
+   本條款的任何一部分若被認定無效，其餘部分仍然有效。
+
+
+Pyrite Terms of Use
+=========================
+
+Copyright © the Pyrite authors. All rights not expressly granted are reserved.
+
+By using, installing or passing on Pyrite (the Windows version; "the Software"), you agree to these terms. If you do not agree, do not use it.
+
+1. Licence
+   (1) You may use the Software free of charge, alone or as a group.
+   (2) You may pass on the official, unmodified installers as they are, without charging for them and
+       without claiming to have made them.
+   (3) You may not: sell or rent the Software; distribute modified versions, or distribute the Software bundled into
+       other software; remove or alter its copyright and licence notices; to the extent permitted by law,
+       disassemble, decompile or reverse-engineer it.
+   (4) The third-party open-source components in the Software are used under their own licences (their
+       notices come with the installers); these terms do not restrict your rights under them.
+
+2. Data and third-party services
+   (1) The Software keeps its data on your computer and uploads nothing. The authors do not collect your data and
+       cannot reach it; backups are your own responsibility.
+   (2) When you record foreign money, the Software may ask public services (open.er-api.com, Bank of Taiwan) for
+       exchange rates; none of your records are sent, and it can be turned off in the settings. Rates, interest and
+       card statement amounts are estimates for reference only: the bank's statement prevails. The Software gives no
+       financial, tax or legal advice.
+   (3) You are responsible for having the right to use the content you put into the Software.
+
+3. Prohibited use
+   You may not use the Software to infringe copyright or any other right of others, or for any unlawful purpose.
+
+4. (Reserved)
+
+5. No warranty
+   The Software is provided "as is", without warranty of any kind, express or implied, including but not limited to
+   the warranties of merchantability, fitness for a particular purpose and non-infringement.
+
+6. Limitation of liability
+   To the maximum extent permitted by law, the authors of the Software are not liable for any damage arising from the
+   use of, or inability to use, the Software, including loss of data, loss of business, or any direct, indirect,
+   incidental or consequential damage, even if advised of the possibility of such damage.
+
+7. Changes and termination
+   (1) The authors may change these terms; a new version of the terms comes with, and applies to, a new version of the
+       Software.
+   (2) If you breach these terms, the rights they grant you end automatically, and you must stop using and delete the
+       Software.
+
+8. General
+   If any part of these terms is held invalid, the rest remains in effect.
+
+If the two language versions differ, the Chinese version prevails.
