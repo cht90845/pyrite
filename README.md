@@ -7,15 +7,16 @@
 # Pyrite
 
 ### 一個人用的記帳，信用卡和分期都算得清楚
-不用帳號，帳只存在這台電腦。
+不用帳號，帳只存在自己的手機和電腦。
 
 [![Release](https://img.shields.io/github/v/release/cht90845/pyrite?label=%E6%9C%80%E6%96%B0%E7%89%88&labelColor=27303D&color=826539)](https://github.com/cht90845/pyrite/releases/latest)
 
 ## 下載
 
+[![Android](https://img.shields.io/badge/Android-APK-3ddc84?labelColor=27303D)](https://cht90845.github.io/pyrite/download.html)
 [![Windows](https://img.shields.io/badge/Windows-Komyaku-0078d4?labelColor=27303D)](https://cht90845.github.io/komyaku/)
 
-*Windows 10／11（64 位元，透過 [Komyaku](https://cht90845.github.io/komyaku/) 安裝與更新）*
+*Android 8 以上；Windows 10／11（64 位元，透過 [Komyaku](https://cht90845.github.io/komyaku/) 安裝與更新）*
 
 [官網](https://cht90845.github.io/pyrite/) · [使用說明](https://cht90845.github.io/pyrite/guide.html) · [更新紀錄](https://cht90845.github.io/pyrite/changelog.html)
 

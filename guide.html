@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>使用說明 · Pyrite</title>
-<meta name="description" content="Pyrite：一個人用的記帳軟體，信用卡、分期、預算都算得清楚，帳只存在自己的電腦。">
+<meta name="description" content="Pyrite：一個人用的記帳軟體，信用卡、分期、預算都算得清楚，帳只存在自己的手機和電腦。">
 <link rel="icon" href="icon-192.png">
 <link rel="stylesheet" href="site.css">
 </head>
@@ -15,10 +15,10 @@
 </header>
 <main>
 <div class="with-side docs has-outline"><aside class="side"><span class="side-title">使用說明</span><a href="guide.html" class=on>使用說明</a></aside><div class="doc"><h1>使用說明</h1>
-<p>第一次打開選「建一本新的帳本」，建好現金、銀行和信用卡，就可以開始記。</p>
+<p>第一次打開，建好現金、銀行和信用卡，就可以開始記。電腦版先選「建一本新的帳本」。</p>
 
 <h2 id="s1">記一筆</h2>
-<p>按「記一筆」或 <code>Ctrl+N</code>，打金額、選分類和帳戶，按「記下」。</p>
+<p>按「記一筆」（電腦可以按 <code>Ctrl+N</code>），打金額、選分類和帳戶，按「記下」。</p>
 <ul>
   <li>繳卡費、儲值、提款都是<strong>轉帳</strong>，不算支出。</li>
   <li>固定的收支可以設成<strong>週期性</strong>，到期自動記下，或先問你。</li>
@@ -45,13 +45,23 @@
 <h2 id="s4">預算與圖表</h2>
 <p>每個分類可以設每月預算，超過時會提醒。設了主要發薪日，預算月就從發薪日開始算。</p>
 
-<h2 id="s5">備份</h2>
-<p>帳存在 <code>%LOCALAPPDATA%\Pyrite</code>。請在設定裡打開<strong>自動備份</strong>（每週一次、有密碼），或自己匯出加密備份。忘記密碼就打不開備份，請記好。</p>
+<h2 id="s5">手機和電腦</h2>
+<p>手機可以單獨用。想在電腦上看同一本帳，就把它們配對：</p>
+<ol>
+  <li>電腦：「設定 › 給手機連」，打開後按「加一支手機」。Windows 防火牆詢問時按允許。</li>
+  <li>手機：「設定 › 連到電腦」，按「掃描 QR code」。手機問能不能連附近的裝置時按允許。</li>
+  <li>手機按「搬到電腦」。之後兩邊在同一個網路時會自動同步，電腦關著時手機照樣能記。</li>
+</ol>
+
+<h2 id="s6">備份</h2>
+<p>手機：在「設定 › 匯出與還原」匯出加密備份。移除 App 會連帳一起刪掉，移除前請先匯出。</p>
+<p>電腦：帳存在 <code>%LOCALAPPDATA%\Pyrite</code>。請在設定裡打開<strong>自動備份</strong>（每週一次、有密碼），或自己匯出。</p>
+<p>忘記密碼就打不開備份，請記好。</p>
 <p>參考匯率：<a href="https://www.exchangerate-api.com">Rates By Exchange Rate API</a></p>
-<nav class="steps"><span></span><span></span></nav></div><aside class="outline"><span class="toc-title">此頁內容</span><a href="#s1">記一筆</a><a href="#s2">中途開始用</a><a href="#s3">信用卡與分期</a><a href="#s4">預算與圖表</a><a href="#s5">備份</a></aside></div>
+<nav class="steps"><span></span><span></span></nav></div><aside class="outline"><span class="toc-title">此頁內容</span><a href="#s1">記一筆</a><a href="#s2">中途開始用</a><a href="#s3">信用卡與分期</a><a href="#s4">預算與圖表</a><a href="#s5">手機和電腦</a><a href="#s6">備份</a></aside></div>
 </main>
 <footer>
-  <p><a href="TERMS.txt">使用條款</a> · <a href="https://github.com/cht90845/pyrite/releases">所有版本</a> · 目前版本 0.1.0</p>
+  <p><a href="TERMS.txt">使用條款</a> · <a href="https://github.com/cht90845/pyrite/releases">所有版本</a> · 目前版本 0.1.1</p>
   <p class="fine">Pyrite是獨立專案。</p>
 </footer>
 </body>

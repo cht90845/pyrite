@@ -3,7 +3,7 @@ Pyrite 使用條款
 
 版權所有 © Pyrite作者。保留一切未明示授與的權利。
 
-使用、安裝或轉發Pyrite（Windows 版，以下稱「本軟體」），即表示你同意以下條款。不同意的話，請不要使用。
+使用、安裝或轉發Pyrite（Windows 與 Android 版，以下稱「本軟體」），即表示你同意以下條款。不同意的話，請不要使用。
 
 1. 授權範圍
    (1) 你可以免費使用本軟體，個人或團體使用都可以。
@@ -14,8 +14,9 @@ Pyrite 使用條款
        本條款不限制你依那些授權所享有的權利。
 
 2. 資料與第三方服務
-   (1) 本軟體的資料存在你的電腦上，不會上傳。作者不會收集、也無法取得你的資料；備份由你自己負責。
+   (1) 本軟體的資料存在你的電腦或手機上，不會上傳；你自己配對手機和電腦後，兩者會在你的網路內直接同步。作者不會收集、也無法取得你的資料；備份由你自己負責。
    (2) 你記外幣時，本軟體可能向公開的匯率服務（open.er-api.com、臺灣銀行）查匯率，不會送出你的帳；可以在設定裡關掉。
+       手機版會到 Pyrite 官網檢查有沒有新版（最多一天自動一次），只讀取版本資訊；可以在設定裡關掉。
        匯率、利息、信用卡應繳金額等都是估算，只供參考，實際以銀行的帳單為準；本軟體不提供理財、稅務或法律建議。
    (3) 你放進本軟體的內容，須自行確認有權使用。
 
@@ -44,7 +45,7 @@ Pyrite Terms of Use
 
 Copyright © the Pyrite authors. All rights not expressly granted are reserved.
 
-By using, installing or passing on Pyrite (the Windows version; "the Software"), you agree to these terms. If you do not agree, do not use it.
+By using, installing or passing on Pyrite (the Windows and Android versions; "the Software"), you agree to these terms. If you do not agree, do not use it.
 
 1. Licence
    (1) You may use the Software free of charge, alone or as a group.
@@ -57,10 +58,13 @@ By using, installing or passing on Pyrite (the Windows version; "the Software"),
        notices come with the installers); these terms do not restrict your rights under them.
 
 2. Data and third-party services
-   (1) The Software keeps its data on your computer and uploads nothing. The authors do not collect your data and
+   (1) The Software keeps its data on your computer or phone and uploads nothing; once you pair the two
+       yourself, they sync directly inside your own network. The authors do not collect your data and
        cannot reach it; backups are your own responsibility.
    (2) When you record foreign money, the Software may ask public services (open.er-api.com, Bank of Taiwan) for
-       exchange rates; none of your records are sent, and it can be turned off in the settings. Rates, interest and
+       exchange rates; none of your records are sent, and it can be turned off in the settings. The
+       phone version looks for a newer version on Pyrite's site (by itself once a day at most), reading version
+       information only; it can be turned off too. Rates, interest and
        card statement amounts are estimates for reference only: the bank's statement prevails. The Software gives no
        financial, tax or legal advice.
    (3) You are responsible for having the right to use the content you put into the Software.
